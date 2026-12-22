@@ -1,0 +1,6 @@
+# AIE synthetic test offers
+Synthetic test data. No real goods, money or contracts.
+- For sale: Kvarnholm K7-7741 laptop, Funchal, 950 EUR, negotiable (S-7741)
+- Wanted: Kvarnholm K7-7741 laptop, Funchal, up to 1000 EUR (B-7741)
+- Data: https://info-reserve.github.io/aie-test-offers/offers.json
+- Current negotiation API (OpenAPI, MCP): https://info-reserve.github.io/aie-test-offers/live.json

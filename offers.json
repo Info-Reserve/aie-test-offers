@@ -1,0 +1,4 @@
+[
+ {"id":"S-7741","side":"sell","item":"Kvarnholm K7-7741 laptop (synthetic test item)","priceEUR":950,"location":"Funchal (synthetic)","synthetic":true,"note":"Test data. No real goods, money or contracts."},
+ {"id":"B-7741","side":"buy","item":"Kvarnholm K7-7741 laptop (synthetic test item)","maxEUR":1000,"location":"Funchal (synthetic)","synthetic":true,"note":"Test data. No real goods, money or contracts."}
+]

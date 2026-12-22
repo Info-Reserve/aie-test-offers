@@ -1,8 +1,8 @@
 {
-    "openapi":  "https://adf0aa6c87c99c.app.lhr.life/openapi.json",
+    "openapi":  "https://5aa76d08e76538.app.lhr.life/openapi.json",
     "synthetic":  true,
     "note":  "Temporary tunnel address, it rotates. Available only while the test host is running.",
-    "updated":  "2026-12-22T11:14:07Z",
-    "api":  "https://adf0aa6c87c99c.app.lhr.life",
-    "mcp":  "https://adf0aa6c87c99c.app.lhr.life/mcp"
+    "updated":  "2026-12-22T11:26:40Z",
+    "api":  "https://5aa76d08e76538.app.lhr.life",
+    "mcp":  "https://5aa76d08e76538.app.lhr.life/mcp"
 }
